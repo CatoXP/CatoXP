@@ -33,8 +33,8 @@
 <img src="assets/h_more_es.svg" width="70%" alt="Más proyectos">
 
 <p align="center">
-<a href="https://github.com/CatoXP/portfolio-data-science/tree/main/03-analisis-de-datos/consumo-retail"><img src="assets/card_retail_es.svg" width="49%" alt="Consumo en retail — 399 reglas de asociación"></a>
 <a href="https://catoxp.github.io/torre-del-caribe-unrc-2026/"><img src="assets/card_torre_es.svg" width="49%" alt="Torre del Caribe — 86% de acierto en 156 casos"></a>
+<a href="https://github.com/CatoXP/portfolio-data-science/tree/main/03-analisis-de-datos/consumo-retail"><img src="assets/card_retail_es.svg" width="49%" alt="Consumo en retail — 399 reglas de asociación"></a>
 </p>
 
 | Proyecto | Qué es | Enlaces |
