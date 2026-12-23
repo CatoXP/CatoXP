@@ -6,7 +6,7 @@
 
 <p><a href="#user-content-projects"><img src="assets/menu_projects_en.svg" height="44" alt="Projects"></a>&nbsp;<a href="#user-content-experience"><img src="assets/menu_experience_en.svg" height="44" alt="Experience"></a>&nbsp;<a href="#user-content-stack"><img src="assets/menu_stack_en.svg" height="44" alt="Stack"></a>&nbsp;<a href="#user-content-contact"><img src="assets/menu_contact_en.svg" height="44" alt="Contact"></a></p>
 
-**Data scientist building machine learning models and LLM-powered tools (RAG) that turn data into decisions** — with a focus on finance, credit risk and banking regulation.
+**I study Data Science for Business and learn AI by building things that can be tested.** These are my projects, including what didn't work.
 
 </div>
 
@@ -25,7 +25,7 @@
 <a href="https://github.com/CatoXP/portfolio-data-science/tree/main/01-ia-engineering/rag-regulacion-bancaria"><img src="assets/card_rag_en.svg" width="49%" alt="Banking Regulation RAG — Recall@20 91%"></a>
 <a href="https://github.com/CatoXP/portfolio-data-science/tree/main/02-machine-learning/credit-scoring-predicting"><img src="assets/card_credit_en.svg" width="49%" alt="Credit Scoring Prediction — AUC 0.861"></a>
 <a href="https://github.com/CatoXP/portfolio-data-science/tree/main/02-machine-learning/home-credit-default-risk-gci-utokyo"><img src="assets/card_homecredit_en.svg" width="49%" alt="Home Credit Default Risk — AUC 0.774"></a>
-<a href="https://github.com/CatoXP/deteccion-bovinos-cnn"><img src="assets/card_bovinos_en.svg" width="49%" alt="Cattle Pathology Detection — 391 images"></a>
+<a href="https://github.com/CatoXP/deteccion-bovinos-cnn"><img src="assets/card_bovinos_en.svg" width="49%" alt="Cattle Detection — mAP50 0.85"></a>
 </p>
 
 <img src="assets/h_more_en.svg" width="70%" alt="More projects">
@@ -119,8 +119,7 @@ Database structure and SQL query optimisation (**−30% processing time**); admi
 - Big Data Foundations – Level 1 — IBM (2026)
 - Data Analytics Essentials — Cisco Networking Academy (2025)
 - Métodos estadísticos en data analytics — Accenture (2026)
-- Google Data Analytics: *Foundations*, *Ask Questions to Make Data-Driven Decisions*, *Prepare Data for Exploration* — Google (2026)
-- Google Analytics (in progress) — Google (2026)
+- Google Data Analytics Professional Certificate (9 courses) — Google (2026)
 - Introducción a Ciencia de Datos — Santander Open Academy (2025)
 - Analista de Datos — DS4B (2024)
 
@@ -160,7 +159,7 @@ Database structure and SQL query optimisation (**−30% processing time**); admi
 <img src="assets/h_contact_en.svg" width="70%" alt="Let's connect">
 
 <p align="center">
-Always happy to talk about <b>data science, machine learning and AI engineering (RAG & LLMs)</b> — especially in finance, credit risk and regulation.<br><br>
+Working in AI, or just getting started? Write to me, I love talking about this.<br><br>
 <a href="https://www.linkedin.com/in/brandon-uriel-garcia-sanchez-9ab77b320"><img src="https://img.shields.io/badge/LinkedIn-ff2e3a?style=for-the-badge&logo=linkedin&logoColor=0a0a0b"></a>
 <a href="mailto:garciasanchezbrandonu@gmail.com"><img src="https://img.shields.io/badge/Email-f2ede3?style=for-the-badge&logo=gmail&logoColor=0a0a0b"></a>
 <a href="https://github.com/CatoXP/portfolio-data-science"><img src="https://img.shields.io/badge/Portfolio-17171a?style=for-the-badge&logo=github&logoColor=ff2e3a"></a>
