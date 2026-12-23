@@ -12,7 +12,7 @@
 
 <img src="assets/h_highlights_en.svg" width="70%" alt="Highlights">
 
-- 🤖 Built a **local RAG + LLM assistant over Mexico's Banking Law** (799 article-level chunks, e5 embeddings, ChromaDB, cross-encoder re-ranking, Gemma 3): finds the right article in the top 20 for **91%** of 22 test questions; re-ranking lifted MRR **+65%** over the baseline (0.37 → 0.61) — [see project](https://github.com/CatoXP/portfolio-data-science/tree/main/01-ia-engineering/rag-regulacion-bancaria)
+- 🤖 Built a **local RAG + LLM assistant over Mexico's Banking Law** (799 article-level chunks, e5 embeddings, ChromaDB, cross-encoder re-ranking, Gemma 3): finds the right article in the top 20 for **91%** of 22 test questions; re-ranking lifted MRR **+65%** over the baseline (0.37 → 0.61) — **[try the demo](https://catoxp.github.io/portafolio-datascience-arcade/asistente/)** (in Spanish) · [see project](https://github.com/CatoXP/portfolio-data-science/tree/main/01-ia-engineering/rag-regulacion-bancaria)
 - 🧠 Competed in the ML competition of **GCI World 2026**, the data science program of the **Matsuo-Iwasawa Lab, UTokyo** — public leaderboard ROC-AUC **0.774**
 - ⚡ **−30% processing time** after redesigning database structure and SQL queries at MAXI
 - 📈 **+10% sales** using historical sales analysis to drive restocking decisions

@@ -12,7 +12,7 @@
 
 <img src="assets/h_highlights_es.svg" width="70%" alt="Logros">
 
-- 🤖 Construí un **asistente RAG + LLM local sobre la Ley de Instituciones de Crédito** (799 chunks por artículo, embeddings e5, ChromaDB, re-ranking con cross-encoder, Gemma 3): encuentra el artículo correcto en el top 20 para el **91%** de 22 preguntas de prueba; el re-ranking subió el MRR **+65%** vs la línea base (0.37 → 0.61) — [ver proyecto](https://github.com/CatoXP/portfolio-data-science/tree/main/01-ia-engineering/rag-regulacion-bancaria)
+- 🤖 Construí un **asistente RAG + LLM local sobre la Ley de Instituciones de Crédito** (799 chunks por artículo, embeddings e5, ChromaDB, re-ranking con cross-encoder, Gemma 3): encuentra el artículo correcto en el top 20 para el **91%** de 22 preguntas de prueba; el re-ranking subió el MRR **+65%** vs la línea base (0.37 → 0.61) — **[probar demo](https://catoxp.github.io/portafolio-datascience-arcade/asistente/)** · [ver proyecto](https://github.com/CatoXP/portfolio-data-science/tree/main/01-ia-engineering/rag-regulacion-bancaria)
 - 🧠 Participé en la competencia de ML de **GCI World 2026**, el programa de ciencia de datos del **Matsuo-Iwasawa Lab, UTokyo**: ROC-AUC **0.774** en el leaderboard público
 - ⚡ **−30% en tiempo de procesamiento** al rediseñar la estructura de la base de datos y las consultas SQL en MAXI
 - 📈 **+10% en ventas** usando el análisis de ventas históricas para decidir el reabastecimiento
