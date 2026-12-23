@@ -6,7 +6,7 @@
 
 <p><a href="#user-content-projects"><img src="assets/menu_projects_es.svg" height="44" alt="Proyectos"></a>&nbsp;<a href="#user-content-experience"><img src="assets/menu_experience_es.svg" height="44" alt="Experiencia"></a>&nbsp;<a href="#user-content-stack"><img src="assets/menu_stack_es.svg" height="44" alt="Stack"></a>&nbsp;<a href="#user-content-contact"><img src="assets/menu_contact_es.svg" height="44" alt="Contacto"></a></p>
 
-**Estudio Ciencias de Datos para Negocios y aprendo IA construyendo cosas que se pueden probar.** Aquí están mis proyectos, con lo que funcionó y lo que no.
+**Científico de datos enfocado en machine learning e ingeniería de IA.** Desarrollo modelos predictivos y sistemas RAG con LLMs, con evaluación medible y resultados explicables, aplicados a finanzas, riesgo crediticio y regulación bancaria.
 
 </div>
 
@@ -159,7 +159,7 @@ Optimización de la estructura y de las consultas SQL (**−30% de tiempo de pro
 <img src="assets/h_contact_es.svg" width="70%" alt="Conectemos">
 
 <p align="center">
-¿Trabajas en IA o vas empezando? Escríbeme, me gusta platicar de esto.<br><br>
+Abierto a conversar sobre <b>ciencia de datos, machine learning e ingeniería de IA (RAG y LLMs)</b>, en especial en finanzas, riesgo crediticio y regulación.<br><br>
 <a href="https://www.linkedin.com/in/brandon-uriel-garcia-sanchez-9ab77b320"><img src="https://img.shields.io/badge/LinkedIn-ff2e3a?style=for-the-badge&logo=linkedin&logoColor=0a0a0b"></a>
 <a href="mailto:garciasanchezbrandonu@gmail.com"><img src="https://img.shields.io/badge/Email-f2ede3?style=for-the-badge&logo=gmail&logoColor=0a0a0b"></a>
 <a href="https://github.com/CatoXP/portfolio-data-science"><img src="https://img.shields.io/badge/Portafolio-17171a?style=for-the-badge&logo=github&logoColor=ff2e3a"></a>

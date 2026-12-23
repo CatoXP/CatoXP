@@ -6,7 +6,7 @@
 
 <p><a href="#user-content-projects"><img src="assets/menu_projects_en.svg" height="44" alt="Projects"></a>&nbsp;<a href="#user-content-experience"><img src="assets/menu_experience_en.svg" height="44" alt="Experience"></a>&nbsp;<a href="#user-content-stack"><img src="assets/menu_stack_en.svg" height="44" alt="Stack"></a>&nbsp;<a href="#user-content-contact"><img src="assets/menu_contact_en.svg" height="44" alt="Contact"></a></p>
 
-**I study Data Science for Business and learn AI by building things that can be tested.** These are my projects, including what didn't work.
+**Data scientist focused on machine learning and AI engineering.** I build predictive models and LLM-powered RAG systems with measurable evaluation and explainable results, applied to finance, credit risk and banking regulation.
 
 </div>
 
@@ -159,7 +159,7 @@ Database structure and SQL query optimisation (**−30% processing time**); admi
 <img src="assets/h_contact_en.svg" width="70%" alt="Let's connect">
 
 <p align="center">
-Working in AI, or just getting started? Write to me, I love talking about this.<br><br>
+Open to conversations about <b>data science, machine learning and AI engineering (RAG & LLMs)</b>, especially in finance, credit risk and regulation.<br><br>
 <a href="https://www.linkedin.com/in/brandon-uriel-garcia-sanchez-9ab77b320"><img src="https://img.shields.io/badge/LinkedIn-ff2e3a?style=for-the-badge&logo=linkedin&logoColor=0a0a0b"></a>
 <a href="mailto:garciasanchezbrandonu@gmail.com"><img src="https://img.shields.io/badge/Email-f2ede3?style=for-the-badge&logo=gmail&logoColor=0a0a0b"></a>
 <a href="https://github.com/CatoXP/portfolio-data-science"><img src="https://img.shields.io/badge/Portfolio-17171a?style=for-the-badge&logo=github&logoColor=ff2e3a"></a>
