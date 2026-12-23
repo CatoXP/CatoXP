@@ -12,7 +12,9 @@
 
 <img src="assets/h_highlights_en.svg" width="70%" alt="Highlights">
 
-- 🤖 Built a **local RAG + LLM assistant over Mexico's Banking Law** (799 article-level chunks, e5 embeddings, ChromaDB, cross-encoder re-ranking, Gemma 3): finds the right article in the top 20 for **91%** of 22 test questions; re-ranking lifted MRR **+65%** over the baseline (0.37 → 0.61) — **[try the demo](https://catoxp.github.io/portafolio-datascience-arcade/asistente/)** (in Spanish) · [see project](https://github.com/CatoXP/portfolio-data-science/tree/main/01-ia-engineering/rag-regulacion-bancaria)
+- 🤖 Built a **local RAG + LLM assistant over Mexico's Banking Law** (e5 embeddings, ChromaDB, cross-encoder re-ranking, Gemma 3): the right article is in the top five for **62 of 82 questions (76%)**, and re-ranking puts it first in **48, up from 32** without it — **[try the demo](https://catoxp.github.io/portafolio-datascience-arcade/asistente/)** (in Spanish) · [see project](https://github.com/CatoXP/portfolio-data-science/tree/main/01-ia-engineering/rag-regulacion-bancaria)
+- 💳 **Credit risk** model with LightGBM on 150,000 customers: **AUC 0.870** on held-out data and **345 fewer good customers rejected** at the same detection rate — [slides](https://catoxp.github.io/portafolio-datascience-arcade/presentaciones/credit-scoring/) (in Spanish)
+- 🐄 Cattle detector on a custom dataset: a **label audit** uncovered 22 images with unlabelled cattle; once corrected, the model reaches **mAP50 0.91** on the test set — [slides](https://catoxp.github.io/portafolio-datascience-arcade/presentaciones/bovinos/) (in Spanish)
 - 🧠 Competed in the ML competition of **GCI World 2026**, the data science program of the **Matsuo-Iwasawa Lab, UTokyo** — public leaderboard ROC-AUC **0.774**
 - ⚡ **−30% processing time** after redesigning database structure and SQL queries at MAXI
 - 📈 **+10% sales** using historical sales analysis to drive restocking decisions
@@ -22,22 +24,23 @@
 <img src="assets/h_projects_en.svg" width="70%" alt="Featured projects">
 
 <p align="center">
-<a href="https://github.com/CatoXP/portfolio-data-science/tree/main/01-ia-engineering/rag-regulacion-bancaria"><img src="assets/card_rag_en.svg" width="49%" alt="Banking Regulation RAG — Recall@20 91%"></a>
-<a href="https://github.com/CatoXP/portfolio-data-science/tree/main/02-machine-learning/credit-scoring-predicting"><img src="assets/card_credit_en.svg" width="49%" alt="Credit Scoring Prediction — AUC 0.861"></a>
+<a href="https://github.com/CatoXP/portfolio-data-science/tree/main/01-ia-engineering/rag-regulacion-bancaria"><img src="assets/card_rag_en.svg" width="49%" alt="Banking regulation RAG — Recall@5 76%"></a>
+<a href="https://github.com/CatoXP/portfolio-data-science/tree/main/02-machine-learning/credit-scoring-predicting"><img src="assets/card_credit_en.svg" width="49%" alt="Credit scoring — AUC 0.870"></a>
 <a href="https://github.com/CatoXP/portfolio-data-science/tree/main/02-machine-learning/home-credit-default-risk-gci-utokyo"><img src="assets/card_homecredit_en.svg" width="49%" alt="Home Credit Default Risk — AUC 0.774"></a>
-<a href="https://github.com/CatoXP/deteccion-bovinos-cnn"><img src="assets/card_bovinos_en.svg" width="49%" alt="Cattle Detection — mAP50 0.85"></a>
+<a href="https://github.com/CatoXP/deteccion-bovinos-cnn"><img src="assets/card_bovinos_en.svg" width="49%" alt="Cattle detection — mAP50 0.91"></a>
 </p>
 
 <img src="assets/h_more_en.svg" width="70%" alt="More projects">
 
 <p align="center">
-<a href="https://github.com/CatoXP/portfolio-data-science/tree/main/03-analisis-de-datos/consumo-retail"><img src="assets/card_retail_en.svg" width="49%" alt="Predictive Retail Consumption — Power BI"></a>
-<a href="https://catoxp.github.io/torre-del-caribe-unrc-2026/"><img src="assets/card_torre_en.svg" width="49%" alt="Torre del Caribe — 8.1M rows"></a>
+<a href="https://github.com/CatoXP/portfolio-data-science/tree/main/03-analisis-de-datos/consumo-retail"><img src="assets/card_retail_en.svg" width="49%" alt="Retail consumption — 399 association rules"></a>
+<a href="https://catoxp.github.io/torre-del-caribe-unrc-2026/"><img src="assets/card_torre_en.svg" width="49%" alt="Torre del Caribe — 86% accuracy on 156 cases"></a>
 </p>
 
 | Project | What it is | Links |
 |---|---|---|
-| 🌴 **Torre del Caribe** | Team project (technical lead): data-driven tourism campaign for southern Quintana Roo, 8.1M rows from 15 official sources | [Live site](https://catoxp.github.io/torre-del-caribe-unrc-2026/) · [Repo](https://github.com/CatoXP/torre-del-caribe-unrc-2026) |
+| 🌴 **Torre del Caribe** | Team project (technical lead): data-driven tourism campaign for southern Quintana Roo, 7.8 million official records in 15 clean tables | [Live site](https://catoxp.github.io/torre-del-caribe-unrc-2026/) · [Repo](https://github.com/CatoXP/torre-del-caribe-unrc-2026) |
+| 🎞️ **Slides** (in Spanish) | Every project in nine slides: problem, method, results and limits | [RAG](https://catoxp.github.io/portafolio-datascience-arcade/presentaciones/rag-regulacion-bancaria/) · [Credit scoring](https://catoxp.github.io/portafolio-datascience-arcade/presentaciones/credit-scoring/) · [Home Credit](https://catoxp.github.io/portafolio-datascience-arcade/presentaciones/home-credit/) · [Translator](https://catoxp.github.io/portafolio-datascience-arcade/presentaciones/traductor/) · [Cattle](https://catoxp.github.io/portafolio-datascience-arcade/presentaciones/bovinos/) · [Torre del Caribe](https://catoxp.github.io/portafolio-datascience-arcade/presentaciones/torre-del-caribe/) · [Tortilla](https://catoxp.github.io/portafolio-datascience-arcade/presentaciones/tortilla/) |
 | 📁 **Full portfolio** | All my data science projects, organised by type | [Repo](https://github.com/CatoXP/portfolio-data-science) |
 
 <img src="assets/h_fun_en.svg" width="70%" alt="For fun">
