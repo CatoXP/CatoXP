@@ -38,9 +38,6 @@
 | Proyecto | Qué es | Enlaces |
 |---|---|---|
 | 🌴 **Torre del Caribe** | Proyecto en equipo (responsable técnico): campaña de turismo con datos para el sur de Quintana Roo, 8.1M registros de 15 fuentes oficiales | [Sitio en línea](https://catoxp.github.io/torre-del-caribe-unrc-2026/) · [Repo](https://github.com/CatoXP/torre-del-caribe-unrc-2026) |
-| 🏥 **Sistema de Citas — Centro de Salud** | Reserva de citas médicas en línea con validación y confirmación para el Centro de Salud Rafael Carrillo | [Sitio en línea](https://catoxp.github.io/centro-de-salud-rafael-carrillo-sistema-citas/) · [Repo](https://github.com/CatoXP/centro-de-salud-rafael-carrillo-sistema-citas) |
-| 🎓 **Deserción Escolar (EDA)** | Análisis de la tasa de abandono escolar en México y en la UNRC, con SQL y puntaje de riesgo | [Repo](https://github.com/CatoXP/desercion-escolar-eda) |
-| 💊 **Proyección de Medicamentos — Iztapalapa** | Proyección del consumo de medicamentos y simulación de control de calidad en lotes | [Repo](https://github.com/CatoXP/Simulacion-y-Proyeccion-de-Medicamentos-en-Iztapalapa-usando-Ciencia-de-Datos) |
 | 📁 **Portafolio completo** | Todos mis proyectos de ciencia de datos, organizados por tipo | [Repo](https://github.com/CatoXP/portfolio-data-science) |
 
 <img src="assets/h_fun_es.svg" width="70%" alt="For fun">

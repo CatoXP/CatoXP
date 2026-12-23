@@ -38,9 +38,6 @@
 | Project | What it is | Links |
 |---|---|---|
 | 🌴 **Torre del Caribe** | Team project (technical lead): data-driven tourism campaign for southern Quintana Roo, 8.1M rows from 15 official sources | [Live site](https://catoxp.github.io/torre-del-caribe-unrc-2026/) · [Repo](https://github.com/CatoXP/torre-del-caribe-unrc-2026) |
-| 🏥 **Health Centre Appointment System** | Online appointment booking with validation and confirmation for Centro de Salud Rafael Carrillo | [Live site](https://catoxp.github.io/centro-de-salud-rafael-carrillo-sistema-citas/) · [Repo](https://github.com/CatoXP/centro-de-salud-rafael-carrillo-sistema-citas) |
-| 🎓 **School Dropout EDA** | Dropout-rate analysis for Mexico and UNRC with SQL and risk scoring | [Repo](https://github.com/CatoXP/desercion-escolar-eda) |
-| 💊 **Medication Projection — Iztapalapa** | Medication-consumption projection and quality-control simulation | [Repo](https://github.com/CatoXP/Simulacion-y-Proyeccion-de-Medicamentos-en-Iztapalapa-usando-Ciencia-de-Datos) |
 | 📁 **Full portfolio** | All my data science projects, organised by type | [Repo](https://github.com/CatoXP/portfolio-data-science) |
 
 <img src="assets/h_fun_en.svg" width="70%" alt="For fun">
